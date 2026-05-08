@@ -1,0 +1,33 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  external_id: 1
+  object: MyString
+  kind: MyString
+  state: MyString
+  title: Event One
+  description: MyString
+  url: MyString
+  branded_url: MyString
+  image_link: 
+  availability: true
+  minimum_price_in_cents: 1
+  minimum_price_currency: MyString
+  startdate: 2026-05-06 16:33:11
+  enddate: 2026-05-06 17:33:11
+
+two:
+  external_id: 2
+  object: MyString
+  kind: MyString
+  state: MyString
+  title: Event Two
+  description: MyString
+  url: MyString
+  branded_url: MyString
+  image_link: 
+  availability: true
+  minimum_price_in_cents: 1
+  minimum_price_currency: MyString
+  startdate: 2026-05-06 16:33:11
+  enddate: 2026-05-06 17:33:11

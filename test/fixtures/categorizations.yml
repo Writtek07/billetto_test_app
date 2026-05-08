@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  event: one
+  category: MyString
+  category_localized: MyString
+  subcategory: MyString
+  subcategory_localized: MyString
+  event_type: MyString
+  type_localized: MyString
+
+two:
+  event: two
+  category: MyString
+  category_localized: MyString
+  subcategory: MyString
+  subcategory_localized: MyString
+  event_type: MyString
+  type_localized: MyString
