@@ -63,7 +63,7 @@ group :test do
 end
 
 gem "rest-client", "~> 2.1"
-gem "sidekiq", "< 8.0"
+gem "sidekiq", "< 9.0"
 gem "clerk-sdk-ruby", require: "clerk"
 gem "pagy", "~> 43.4"
 gem "rails_event_store", "~> 2.16"
